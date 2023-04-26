@@ -5,7 +5,13 @@
 The anonymized data we used in our analysis will be in `/data` allowing you to just rerun the analysis. If you want to do a full recreation this page will provide all the information on how to use our scripts.
 
 ## Python Environment
-TODO
+Poetry is officially supported if you want to use a venv.
+
+- [Poetry Docs](https://python-poetry.org/docs/basic-usage/)
+
+- Install Dependencies: `poetry install`
+
+Conda works, but is not officially setup.
 
 ## Data Collection
 
