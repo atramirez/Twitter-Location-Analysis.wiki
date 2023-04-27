@@ -25,12 +25,4 @@ Data cleaning has two sections, data anonymization and analysis cleaning. Since 
 
 ### Data Anonymization
 
-TODO
-
-### Data Analysis Cleaning
-
-TODO
-
-## Data Analysis
-
-TODO
+For the purpose of privacy to the user data we collected all showing of user attached coordinates is set with a userid we created and randomized order. 
